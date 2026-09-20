@@ -1,0 +1,31 @@
+```
+# CMake build artifacts
+build/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+QtDeploySupport.cmake
+
+# Qt auto-generated files
+*_autogen/
+
+# Compiled objects and executables
+*.o
+*.obj
+*.bin
+*.out
+LinuxRdpClient
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+```
